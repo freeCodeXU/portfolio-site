@@ -17,7 +17,8 @@ const ABOUT_URL = `${SITE_URL}/about/`;
 
 export const metadata: Metadata = createPageMetadata({
   title: '关于',
-  description: '关于我 - 全栈工程师，专注于 React/Next.js/Node.js/Spring Boot 技术栈',
+  description:
+    '关于我 - 全栈工程师，专注于 React/Next.js/Node.js/Spring Boot 技术栈',
   path: '/about/',
 });
 
@@ -29,7 +30,8 @@ export default function AboutPage() {
           profilePageNode({
             url: ABOUT_URL,
             name: '关于',
-            description: 'Learn about a full-stack engineer specializing in React/Next.js/Node.js/Spring Boot.',
+            description:
+              'Learn about a full-stack engineer specializing in React/Next.js/Node.js/Spring Boot.',
             hasBreadcrumb: true,
           }),
           breadcrumbNode(ABOUT_URL, [

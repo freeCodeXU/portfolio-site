@@ -3,7 +3,11 @@ import type { Metadata } from 'next';
 import Personal from '@/components/Stats/Personal';
 import Site from '@/components/Stats/Site';
 
-import { StatsAboutMeTitle, StatsHeadings, StatsThisSiteTitle } from '@/components/Template/PageHeadings';
+import {
+  StatsAboutMeTitle,
+  StatsHeadings,
+  StatsThisSiteTitle,
+} from '@/components/Template/PageHeadings';
 import PageWrapper from '@/components/Template/PageWrapper';
 import { createPageMetadata } from '@/lib/metadata';
 

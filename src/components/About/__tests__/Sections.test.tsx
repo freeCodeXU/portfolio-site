@@ -7,8 +7,7 @@ import { createHeadingId, createUniqueHeadingIds } from '@/lib/anchors';
 import AboutContent from '../Sections';
 
 function getActualSectionTitles(markdown: string) {
-  return Array.from(markdown.matchAll(/^# (.+)$/gm))
-    .map((match) => match[1]);
+  return Array.from(markdown.matchAll(/^# (.+)$/gm)).map((match) => match[1]);
 }
 
 describe('AboutContent', () => {
@@ -130,7 +129,9 @@ Lead paragraph.
     firstLink.click();
 
     await waitFor(() => {
-      expect(window.location.hash).toBe(`#${firstLink.getAttribute('href')?.replace('#', '')}`);
+      expect(window.location.hash).toBe(
+        `#${firstLink.getAttribute('href')?.replace('#', '')}`,
+      );
     });
     expect(document.querySelector(window.location.hash)).toBeTruthy();
   });

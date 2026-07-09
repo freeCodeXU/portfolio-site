@@ -2,7 +2,11 @@ import type { Metadata } from 'next';
 
 import ContactIcons from '@/components/Contact/ContactIcons';
 import EmailLink from '@/components/Contact/EmailLink';
-import { ContactDivider, ContactHint, ContactTitle } from '@/components/Template/PageHeadings';
+import {
+  ContactDivider,
+  ContactHint,
+  ContactTitle,
+} from '@/components/Template/PageHeadings';
 import PageWrapper from '@/components/Template/PageWrapper';
 import { createPageMetadata } from '@/lib/metadata';
 

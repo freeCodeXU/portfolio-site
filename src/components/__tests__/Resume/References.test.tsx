@@ -7,9 +7,7 @@ describe('References', () => {
   it('renders the references section', () => {
     render(<References />);
 
-    expect(
-      screen.getByText(/如需参考资料请联系/i),
-    ).toBeInTheDocument();
+    expect(screen.getByText(/如需参考资料请联系/i)).toBeInTheDocument();
   });
 
   it('has a link to the contact page', () => {

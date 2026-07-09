@@ -143,12 +143,12 @@ npm run build    # 输出 out/
 
 ## 常用命令
 
-| 命令 | 说明 |
-|------|------|
-| `npm run dev` | 开发服务器 |
-| `npm run build` | 生产构建 |
-| `npm test` | 运行测试 |
-| `npm run lint` | 代码检查 |
+| 命令             | 说明       |
+| ---------------- | ---------- |
+| `npm run dev`    | 开发服务器 |
+| `npm run build`  | 生产构建   |
+| `npm test`       | 运行测试   |
+| `npm run lint`   | 代码检查   |
 | `npm run format` | 代码格式化 |
 
 ## License

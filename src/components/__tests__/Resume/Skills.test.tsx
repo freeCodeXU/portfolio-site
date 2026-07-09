@@ -29,9 +29,7 @@ describe('Skills', () => {
   it('renders the skills section with title', () => {
     render(<Skills skills={mockSkills} categories={mockCategories} />);
 
-    expect(
-      screen.getByRole('heading', { name: /技能/i }),
-    ).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /技能/i })).toBeInTheDocument();
   });
 
   it('renders category filter buttons including All', () => {

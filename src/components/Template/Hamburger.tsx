@@ -28,7 +28,9 @@ export default function Hamburger() {
         {routes.map((l) => (
           <li key={l.label}>
             <Link href={l.path} onClick={closeMenu}>
-              <h3 className={l.index ? 'index-li' : undefined}>{l.tKey ? t.nav[l.tKey] : l.label}</h3>
+              <h3 className={l.index ? 'index-li' : undefined}>
+                {l.tKey ? t.nav[l.tKey] : l.label}
+              </h3>
             </Link>
           </li>
         ))}
@@ -46,9 +48,7 @@ export default function Hamburger() {
                 type="button"
                 onClick={toggleMenu}
                 className="hamburger-button"
-                aria-label={
-                  open ? t.a11y.closeMenu : t.a11y.openMenu
-                }
+                aria-label={open ? t.a11y.closeMenu : t.a11y.openMenu}
                 aria-expanded={open}
                 aria-controls={MENU_ID}
               >

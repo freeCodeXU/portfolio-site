@@ -4,7 +4,12 @@ import { useEffect, useRef, useState } from 'react';
 
 import { useT } from '@/hooks/useLang';
 
-type SectionId = 'experience' | 'education' | 'skills' | 'courses' | 'references';
+type SectionId =
+  | 'experience'
+  | 'education'
+  | 'skills'
+  | 'courses'
+  | 'references';
 
 /** Offset from top of viewport for intersection detection (header height + nav) */
 const INTERSECTION_MARGIN = '-20% 0px -75% 0px';

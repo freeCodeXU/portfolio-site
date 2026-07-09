@@ -22,7 +22,10 @@ type ButtonAction = {
 };
 
 function createButtonReducer(allKey: string) {
-  return function buttonReducer(state: ButtonState, action: ButtonAction): ButtonState {
+  return function buttonReducer(
+    state: ButtonState,
+    action: ButtonAction,
+  ): ButtonState {
     switch (action.type) {
       case 'TOGGLE_CATEGORY': {
         const newButtons: ButtonState = {};
@@ -48,7 +51,10 @@ export default function Skills({ skills, categories }: SkillsProps) {
     [[t.resume.all, false]].concat(categories.map(({ name }) => [name, false])),
   );
 
-  const [buttons, dispatch] = useReducer(createButtonReducer(t.resume.all), initialButtons);
+  const [buttons, dispatch] = useReducer(
+    createButtonReducer(t.resume.all),
+    initialButtons,
+  );
 
   const handleChildClick = useCallback((label: string) => {
     dispatch({ type: 'TOGGLE_CATEGORY', label });
@@ -85,7 +91,8 @@ export default function Skills({ skills, categories }: SkillsProps) {
     // Filter skills based on active category
     const filteredSkills = sortedSkills.filter(
       (skill) =>
-        activeCategory === t.resume.all || skill.category.includes(activeCategory),
+        activeCategory === t.resume.all ||
+        skill.category.includes(activeCategory),
     );
 
     // Group skills by their primary category for grouped view

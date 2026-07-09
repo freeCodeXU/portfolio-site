@@ -29,9 +29,7 @@ describe('Courses', () => {
   it('renders the courses section with title', () => {
     render(<Courses data={mockCourses} />);
 
-    expect(
-      screen.getByRole('heading', { name: /课程/i }),
-    ).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: /课程/i })).toBeInTheDocument();
   });
 
   it('renders all courses', () => {

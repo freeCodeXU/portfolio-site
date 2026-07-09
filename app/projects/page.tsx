@@ -2,7 +2,11 @@ import type { Metadata } from 'next';
 
 import Cell from '@/components/Projects/Cell';
 import { SchemaGraph } from '@/components/Schema';
-import { ProjectsFeaturedTitle, ProjectsHeadings, ProjectsOtherTitle } from '@/components/Template/PageHeadings';
+import {
+  ProjectsFeaturedTitle,
+  ProjectsHeadings,
+  ProjectsOtherTitle,
+} from '@/components/Template/PageHeadings';
 import PageWrapper from '@/components/Template/PageWrapper';
 import data from '@/data/projects';
 import { createPageMetadata } from '@/lib/metadata';
