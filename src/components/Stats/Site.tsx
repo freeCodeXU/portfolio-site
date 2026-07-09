@@ -5,13 +5,6 @@ import { useT } from '@/hooks/useLang';
 import initialData, { type SiteStatEntry } from '../../data/stats/site';
 import Table from './Table';
 
-type GitHubCacheKey =
-  | 'stargazers_count'
-  | 'subscribers_count'
-  | 'forks'
-  | 'open_issues_count'
-  | 'pushed_at';
-
 interface GitHubData {
   stargazers_count: number;
   subscribers_count: number;
