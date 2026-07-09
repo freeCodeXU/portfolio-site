@@ -3,7 +3,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 
 import { aboutMarkdown } from '@/data/about';
-import { createHeadingId, createUniqueHeadingIds } from '@/lib/anchors';
+import { createUniqueHeadingIds } from '@/lib/anchors';
 import AboutContent from '../Sections';
 
 function getActualSectionTitles(markdown: string) {

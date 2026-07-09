@@ -2,19 +2,19 @@
 
 import {
   createContext,
+  type ReactNode,
   useCallback,
   useContext,
   useEffect,
   useState,
-  type ReactNode,
 } from 'react';
 
 import {
   DEFAULT_LANG,
   LANG_STORAGE_KEY,
-  translations,
   type Lang,
   type Translations,
+  translations,
 } from '@/lib/i18n';
 
 interface LangContextValue {

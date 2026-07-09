@@ -2,8 +2,6 @@
 
 import type { ReactNode } from 'react';
 
-import { LangProvider } from '@/hooks/useLang';
-
 /**
  * Minimal client wrapper for page content that needs translations.
  * Must be a descendant of a LangProvider.

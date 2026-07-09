@@ -1,7 +1,5 @@
 import dayjs from 'dayjs';
 
-import { StatData } from '../../components/Stats/types';
-
 /** Translation keys for stats labels — resolved at render time */
 export type SiteStatKey =
   | 'stars'

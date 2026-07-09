@@ -7,7 +7,7 @@ import type { Lang } from '@/lib/i18n';
 
 export default function LangToggle() {
   const { lang, setLang } = useLang();
-  const t = useT();
+  const _t = useT();
 
   const toggleLang = useCallback(() => {
     setLang(lang === 'zh' ? 'en' : 'zh');

@@ -32,7 +32,7 @@ const FALLBACK_DATA: GitHubData = {
 /**
  * Fetch GitHub stats at build time (client-side).
  */
-async function fetchGitHubStats(): Promise<GitHubData> {
+async function _fetchGitHubStats(): Promise<GitHubData> {
   try {
     const response = await fetch(
       'https://api.github.com/repos/freeCode/portfolio-site',
